@@ -1,14 +1,33 @@
+<div align="center">
+
 # Flockquarium
 
 This is one of those rotating aquarium lamps from the back of a gift shop, except that the fish are real boids.
 
 **Turn it on at [flock.brezgis.com](https://flock.brezgis.com).**
 
-![Bright fish flocking in front of a turning reef in an aquarium lamp](screenshots/demo.webp)
+<img src="screenshots/demo.webp" alt="Bright fish flocking in front of a turning reef in an aquarium lamp" width="100%">
 
-| | |
-|---|---|
-| ![A small shark swimming through the tank while the fish scatter](screenshots/shark.webp)<br>Hold the mouse button down and your cursor becomes a shark. | ![The lamp being switched off and on again](screenshots/lamp-off.webp)<br>Turn the lamp off and the fish become silhouettes. |
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<img src="screenshots/shark.webp" alt="A small shark swimming through the tank while the fish scatter" width="100%">
+
+Hold the mouse button down and your cursor becomes a shark.
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<img src="screenshots/lamp-off.webp" alt="The lamp being switched off and on again" width="100%">
+
+Turn the lamp off and the fish become silhouettes.
+
+</td>
+</tr>
+</table>
 
 The back of the tank is a slowly turning drum with a two-layer reef panorama on it. In front of it, 240 fish
 flock by Craig Reynolds' original three rules, which are separation, alignment, and cohesion. Your
