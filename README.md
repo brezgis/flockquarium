@@ -81,3 +81,7 @@ python3 -m http.server 8000
 - The boids follow Craig Reynolds, [*Flocks, Herds, and Schools* (1986)](https://www.red3d.com/cwr/boids/).
 - The reef panels were generated with ChatGPT image generation.
 - The lamp was inspired by the plastic aquarium motion lamps you find at the back of a gift shop.
+
+## Licence
+
+The code is [MIT licensed](LICENSE).
